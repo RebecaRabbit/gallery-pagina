@@ -117,7 +117,7 @@ aside {
 }
 
 
-@media (min-width: 768px) {
+@media (max-width: 900px) {
     header {
         flex-direction: row;
         justify-content: space-around;
@@ -144,7 +144,7 @@ aside {
 }
 
 
-@media (min-width: 1024px) {
+@media (max-width: 760px) {
     header {
         padding: 30px;
     }
