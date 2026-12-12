@@ -94,9 +94,9 @@ function deletePhoto(index) {
     console.log(`Se ha eliminado la foto ${photos[index].caption}`);
     photos.splice(index, 1);
 
-    saveToJSON();
     showPhotos();
 }
+
 
 function showPhotos() {
     const stuffContainer = document.querySelector("#stuff .gallery-container");
